@@ -1,0 +1,1273 @@
+[
+  {
+    "case": {
+      "label": "把客厅换成木地板",
+      "request": {
+        "text": "把客厅换成木地板",
+        "repeat": 2
+      },
+      "status": "ok",
+      "names": [
+        "客厅"
+      ],
+      "tool": "set_tiling",
+      "value": "oak"
+    },
+    "actual": {
+      "status": "ok",
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "zoneIds": [
+            "zone_6"
+          ],
+          "tiling": {
+            "surface": "oak"
+          }
+        }
+      },
+      "trace": [
+        {
+          "changed": [
+            "客厅"
+          ],
+          "updates": [
+            {
+              "id": "zone_6",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            }
+          ],
+          "count": 1
+        },
+        {
+          "changed": [],
+          "updates": [],
+          "count": 0
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "label": "给卫生间铺防滑砖",
+      "request": {
+        "text": "给卫生间铺防滑砖",
+        "repeat": 2
+      },
+      "status": "ok",
+      "names": [
+        "卫生间"
+      ],
+      "tool": "set_tiling",
+      "value": "bath"
+    },
+    "actual": {
+      "status": "ok",
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "zoneIds": [
+            "zone_2"
+          ],
+          "tiling": {
+            "surface": "bath"
+          }
+        }
+      },
+      "trace": [
+        {
+          "changed": [
+            "卫生间"
+          ],
+          "updates": [
+            {
+              "id": "zone_2",
+              "data": {
+                "tiling": {
+                  "pattern": "grid",
+                  "surface": "bath",
+                  "length": 0.3,
+                  "width": 0.3,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            }
+          ],
+          "count": 1
+        },
+        {
+          "changed": [],
+          "updates": [],
+          "count": 0
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "label": "主卧室做平顶",
+      "request": {
+        "text": "主卧室做平顶",
+        "repeat": 2
+      },
+      "status": "ok",
+      "names": [
+        "主卧室"
+      ],
+      "tool": "set_ceiling",
+      "value": "flat"
+    },
+    "actual": {
+      "status": "ok",
+      "plan": {
+        "tool": "set_ceiling",
+        "args": {
+          "zoneIds": [
+            "zone_5"
+          ],
+          "ceiling": {
+            "type": "flat"
+          }
+        }
+      },
+      "trace": [
+        {
+          "changed": [
+            "主卧室"
+          ],
+          "updates": [
+            {
+              "id": "zone_5",
+              "data": {
+                "ceilingStyle": {
+                  "type": "flat"
+                }
+              }
+            }
+          ],
+          "count": 1
+        },
+        {
+          "changed": [],
+          "updates": [],
+          "count": 0
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "label": "厨房装铝扣板",
+      "request": {
+        "text": "厨房装铝扣板",
+        "repeat": 2
+      },
+      "status": "ok",
+      "names": [
+        "厨房"
+      ],
+      "tool": "set_ceiling",
+      "value": "alu"
+    },
+    "actual": {
+      "status": "ok",
+      "plan": {
+        "tool": "set_ceiling",
+        "args": {
+          "zoneIds": [
+            "zone_0"
+          ],
+          "ceiling": {
+            "type": "alu"
+          }
+        }
+      },
+      "trace": [
+        {
+          "changed": [
+            "厨房"
+          ],
+          "updates": [
+            {
+              "id": "zone_0",
+              "data": {
+                "ceilingStyle": {
+                  "type": "alu"
+                }
+              }
+            }
+          ],
+          "count": 1
+        },
+        {
+          "changed": [],
+          "updates": [],
+          "count": 0
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "label": "请给卧室和书房铺上木地板",
+      "request": {
+        "text": "请给卧室和书房铺上木地板",
+        "repeat": 2
+      },
+      "status": "ok",
+      "names": [
+        "卧室",
+        "书房"
+      ],
+      "tool": "set_tiling",
+      "value": "oak"
+    },
+    "actual": {
+      "status": "ok",
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "zoneIds": [
+            "zone_3",
+            "zone_7"
+          ],
+          "tiling": {
+            "surface": "oak"
+          }
+        }
+      },
+      "trace": [
+        {
+          "changed": [
+            "卧室",
+            "书房"
+          ],
+          "updates": [
+            {
+              "id": "zone_3",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            },
+            {
+              "id": "zone_7",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            }
+          ],
+          "count": 2
+        },
+        {
+          "changed": [],
+          "updates": [],
+          "count": 0
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "label": "客厅、餐厅做平顶",
+      "request": {
+        "text": "客厅、餐厅做平顶",
+        "repeat": 2
+      },
+      "status": "ok",
+      "names": [
+        "客厅",
+        "餐厅"
+      ],
+      "tool": "set_ceiling",
+      "value": "flat"
+    },
+    "actual": {
+      "status": "ok",
+      "plan": {
+        "tool": "set_ceiling",
+        "args": {
+          "zoneIds": [
+            "zone_6",
+            "zone_1"
+          ],
+          "ceiling": {
+            "type": "flat"
+          }
+        }
+      },
+      "trace": [
+        {
+          "changed": [
+            "餐厅",
+            "客厅"
+          ],
+          "updates": [
+            {
+              "id": "zone_1",
+              "data": {
+                "ceilingStyle": {
+                  "type": "flat"
+                }
+              }
+            },
+            {
+              "id": "zone_6",
+              "data": {
+                "ceilingStyle": {
+                  "type": "flat"
+                }
+              }
+            }
+          ],
+          "count": 2
+        },
+        {
+          "changed": [],
+          "updates": [],
+          "count": 0
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "label": "帮我改一下卧室",
+      "request": {
+        "text": "帮我改一下卧室"
+      },
+      "status": "clarify",
+      "names": [],
+      "tool": "",
+      "value": ""
+    },
+    "actual": {
+      "status": "clarify",
+      "trace": []
+    }
+  },
+  {
+    "case": {
+      "label": "铺木地板",
+      "request": {
+        "text": "铺木地板"
+      },
+      "status": "clarify",
+      "names": [],
+      "tool": "",
+      "value": ""
+    },
+    "actual": {
+      "status": "clarify",
+      "trace": []
+    }
+  },
+  {
+    "case": {
+      "label": "阳台铺木地板",
+      "request": {
+        "text": "阳台铺木地板"
+      },
+      "status": "clarify",
+      "names": [],
+      "tool": "",
+      "value": ""
+    },
+    "actual": {
+      "status": "clarify",
+      "trace": []
+    }
+  },
+  {
+    "case": {
+      "label": "车库铺木地板",
+      "request": {
+        "text": "车库铺木地板"
+      },
+      "status": "clarify",
+      "names": [],
+      "tool": "",
+      "value": ""
+    },
+    "actual": {
+      "status": "clarify",
+      "trace": []
+    }
+  },
+  {
+    "case": {
+      "label": "客厅和车库铺木地板",
+      "request": {
+        "text": "客厅和车库铺木地板"
+      },
+      "status": "clarify",
+      "names": [],
+      "tool": "",
+      "value": ""
+    },
+    "actual": {
+      "status": "clarify",
+      "trace": []
+    }
+  },
+  {
+    "case": {
+      "label": "不要给客厅铺木地板",
+      "request": {
+        "text": "不要给客厅铺木地板"
+      },
+      "status": "clarify",
+      "names": [],
+      "tool": "",
+      "value": ""
+    },
+    "actual": {
+      "status": "clarify",
+      "trace": []
+    }
+  },
+  {
+    "case": {
+      "label": "客厅铺木地板还是防滑砖",
+      "request": {
+        "text": "客厅铺木地板还是防滑砖"
+      },
+      "status": "clarify",
+      "names": [],
+      "tool": "",
+      "value": ""
+    },
+    "actual": {
+      "status": "clarify",
+      "trace": []
+    }
+  },
+  {
+    "case": {
+      "label": "全屋换成木地板",
+      "request": {
+        "text": "全屋换成木地板"
+      },
+      "status": "clarify",
+      "names": [],
+      "tool": "",
+      "value": ""
+    },
+    "actual": {
+      "status": "clarify",
+      "trace": []
+    }
+  },
+  {
+    "case": {
+      "label": "客厅和客厅铺木地板",
+      "request": {
+        "text": "客厅和客厅铺木地板"
+      },
+      "status": "clarify",
+      "names": [],
+      "tool": "",
+      "value": ""
+    },
+    "actual": {
+      "status": "clarify",
+      "trace": []
+    }
+  },
+  {
+    "case": {
+      "label": "未知房间",
+      "request": {
+        "plan": {
+          "tool": "set_tiling",
+          "args": {
+            "zoneIds": [
+              "zone_99"
+            ],
+            "tiling": {}
+          }
+        },
+        "guard": false
+      },
+      "status": "zone_unknown",
+      "names": [],
+      "tool": "set_tiling",
+      "value": ""
+    },
+    "actual": {
+      "status": "zone_unknown",
+      "trace": [],
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "zoneIds": [
+            "zone_99"
+          ],
+          "tiling": {}
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "label": "空房间数组",
+      "request": {
+        "plan": {
+          "tool": "set_tiling",
+          "args": {
+            "zoneIds": [],
+            "tiling": {}
+          }
+        },
+        "guard": false
+      },
+      "status": "zone_unknown",
+      "names": [],
+      "tool": "set_tiling",
+      "value": ""
+    },
+    "actual": {
+      "status": "zone_unknown",
+      "trace": [],
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "zoneIds": [],
+          "tiling": {}
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "label": "非法材质",
+      "request": {
+        "plan": {
+          "tool": "set_tiling",
+          "args": {
+            "zoneIds": [
+              "zone_1"
+            ],
+            "tiling": {
+              "surface": "bad"
+            }
+          }
+        },
+        "guard": false
+      },
+      "status": "surface_unknown",
+      "names": [],
+      "tool": "set_tiling",
+      "value": ""
+    },
+    "actual": {
+      "status": "surface_unknown",
+      "trace": [],
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "zoneIds": [
+            "zone_1"
+          ],
+          "tiling": {
+            "surface": "bad"
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "label": "非法铺法",
+      "request": {
+        "plan": {
+          "tool": "set_tiling",
+          "args": {
+            "zoneIds": [
+              "zone_1"
+            ],
+            "tiling": {
+              "pattern": "bad"
+            }
+          }
+        },
+        "guard": false
+      },
+      "status": "pattern_unknown",
+      "names": [],
+      "tool": "set_tiling",
+      "value": ""
+    },
+    "actual": {
+      "status": "pattern_unknown",
+      "trace": [],
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "zoneIds": [
+            "zone_1"
+          ],
+          "tiling": {
+            "pattern": "bad"
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "label": "砖长为零",
+      "request": {
+        "plan": {
+          "tool": "set_tiling",
+          "args": {
+            "zoneIds": [
+              "zone_1"
+            ],
+            "tiling": {
+              "length": 0
+            }
+          }
+        },
+        "guard": false
+      },
+      "status": "tiling_invalid",
+      "names": [],
+      "tool": "set_tiling",
+      "value": ""
+    },
+    "actual": {
+      "status": "tiling_invalid",
+      "trace": [],
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "zoneIds": [
+            "zone_1"
+          ],
+          "tiling": {
+            "length": 0
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "label": "负砖缝",
+      "request": {
+        "plan": {
+          "tool": "set_tiling",
+          "args": {
+            "zoneIds": [
+              "zone_1"
+            ],
+            "tiling": {
+              "grout": -0.01
+            }
+          }
+        },
+        "guard": false
+      },
+      "status": "tiling_invalid",
+      "names": [],
+      "tool": "set_tiling",
+      "value": ""
+    },
+    "actual": {
+      "status": "tiling_invalid",
+      "trace": [],
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "zoneIds": [
+            "zone_1"
+          ],
+          "tiling": {
+            "grout": -0.01
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "label": "吊顶下沉 -0.01 m",
+      "request": {
+        "plan": {
+          "tool": "set_ceiling",
+          "args": {
+            "zoneIds": [
+              "zone_0"
+            ],
+            "ceiling": {
+              "type": "flat",
+              "drop": -0.01
+            }
+          }
+        },
+        "guard": false
+      },
+      "status": "ceiling_invalid",
+      "names": [],
+      "tool": "set_ceiling",
+      "value": "flat"
+    },
+    "actual": {
+      "status": "ceiling_invalid",
+      "trace": [],
+      "plan": {
+        "tool": "set_ceiling",
+        "args": {
+          "zoneIds": [
+            "zone_0"
+          ],
+          "ceiling": {
+            "type": "flat",
+            "drop": -0.01
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "label": "吊顶下沉 0 m",
+      "request": {
+        "plan": {
+          "tool": "set_ceiling",
+          "args": {
+            "zoneIds": [
+              "zone_0"
+            ],
+            "ceiling": {
+              "type": "flat",
+              "drop": 0
+            }
+          }
+        },
+        "guard": false
+      },
+      "status": "ok",
+      "names": [
+        "厨房"
+      ],
+      "tool": "set_ceiling",
+      "value": "flat"
+    },
+    "actual": {
+      "status": "ok",
+      "plan": {
+        "tool": "set_ceiling",
+        "args": {
+          "zoneIds": [
+            "zone_0"
+          ],
+          "ceiling": {
+            "type": "flat",
+            "drop": 0
+          }
+        }
+      },
+      "trace": [
+        {
+          "changed": [
+            "厨房"
+          ],
+          "updates": [
+            {
+              "id": "zone_0",
+              "data": {
+                "ceilingStyle": {
+                  "type": "flat",
+                  "drop": 0
+                }
+              }
+            }
+          ],
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "label": "吊顶下沉 2 m",
+      "request": {
+        "plan": {
+          "tool": "set_ceiling",
+          "args": {
+            "zoneIds": [
+              "zone_0"
+            ],
+            "ceiling": {
+              "type": "flat",
+              "drop": 2
+            }
+          }
+        },
+        "guard": false
+      },
+      "status": "ok",
+      "names": [
+        "厨房"
+      ],
+      "tool": "set_ceiling",
+      "value": "flat"
+    },
+    "actual": {
+      "status": "ok",
+      "plan": {
+        "tool": "set_ceiling",
+        "args": {
+          "zoneIds": [
+            "zone_0"
+          ],
+          "ceiling": {
+            "type": "flat",
+            "drop": 2
+          }
+        }
+      },
+      "trace": [
+        {
+          "changed": [
+            "厨房"
+          ],
+          "updates": [
+            {
+              "id": "zone_0",
+              "data": {
+                "ceilingStyle": {
+                  "type": "flat",
+                  "drop": 2
+                }
+              }
+            }
+          ],
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "label": "吊顶下沉 2.01 m",
+      "request": {
+        "plan": {
+          "tool": "set_ceiling",
+          "args": {
+            "zoneIds": [
+              "zone_0"
+            ],
+            "ceiling": {
+              "type": "flat",
+              "drop": 2.01
+            }
+          }
+        },
+        "guard": false
+      },
+      "status": "ceiling_invalid",
+      "names": [],
+      "tool": "set_ceiling",
+      "value": "flat"
+    },
+    "actual": {
+      "status": "ceiling_invalid",
+      "trace": [],
+      "plan": {
+        "tool": "set_ceiling",
+        "args": {
+          "zoneIds": [
+            "zone_0"
+          ],
+          "ceiling": {
+            "type": "flat",
+            "drop": 2.01
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "label": "遗漏房间 ID 原生对照",
+      "request": {
+        "plan": {
+          "tool": "set_tiling",
+          "args": {
+            "tiling": {
+              "surface": "oak"
+            }
+          }
+        },
+        "guard": false
+      },
+      "status": "ok",
+      "names": [
+        "厨房",
+        "餐厅",
+        "卫生间",
+        "卧室",
+        "衣帽间",
+        "主卧室",
+        "客厅",
+        "书房",
+        "储物阳台",
+        "生活阳台"
+      ],
+      "tool": "set_tiling",
+      "value": "oak"
+    },
+    "actual": {
+      "status": "ok",
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "tiling": {
+            "surface": "oak"
+          }
+        }
+      },
+      "trace": [
+        {
+          "changed": [
+            "厨房",
+            "餐厅",
+            "卫生间",
+            "卧室",
+            "衣帽间",
+            "主卧室",
+            "客厅",
+            "书房",
+            "储物阳台",
+            "生活阳台"
+          ],
+          "updates": [
+            {
+              "id": "zone_0",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            },
+            {
+              "id": "zone_1",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            },
+            {
+              "id": "zone_2",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            },
+            {
+              "id": "zone_3",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            },
+            {
+              "id": "zone_4",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            },
+            {
+              "id": "zone_5",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            },
+            {
+              "id": "zone_6",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            },
+            {
+              "id": "zone_7",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            },
+            {
+              "id": "zone_8",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            },
+            {
+              "id": "zone_9",
+              "data": {
+                "tiling": {
+                  "pattern": "running-bond",
+                  "surface": "oak",
+                  "length": 1.2,
+                  "width": 0.2,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            }
+          ],
+          "count": 10
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "label": "房间与楼层 ID 混用 原生对照",
+      "request": {
+        "plan": {
+          "tool": "set_tiling",
+          "args": {
+            "zoneIds": [
+              "zone_0",
+              "level_1"
+            ],
+            "tiling": {
+              "surface": "bath"
+            }
+          }
+        },
+        "guard": false
+      },
+      "status": "ok",
+      "names": [
+        "厨房"
+      ],
+      "tool": "set_tiling",
+      "value": "bath"
+    },
+    "actual": {
+      "status": "ok",
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "zoneIds": [
+            "zone_0",
+            "level_1"
+          ],
+          "tiling": {
+            "surface": "bath"
+          }
+        }
+      },
+      "trace": [
+        {
+          "changed": [
+            "厨房"
+          ],
+          "updates": [
+            {
+              "id": "zone_0",
+              "data": {
+                "tiling": {
+                  "pattern": "grid",
+                  "surface": "bath",
+                  "length": 0.3,
+                  "width": 0.3,
+                  "grout": 0.002,
+                  "rotationDeg": 0,
+                  "waste": 0.05,
+                  "jointScale": 0.01
+                }
+              }
+            }
+          ],
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "label": "遗漏房间 ID 拦截",
+      "request": {
+        "plan": {
+          "tool": "set_tiling",
+          "args": {
+            "tiling": {
+              "surface": "oak"
+            }
+          }
+        },
+        "guard": true
+      },
+      "status": "blocked",
+      "names": [],
+      "tool": "set_tiling",
+      "value": "oak"
+    },
+    "actual": {
+      "status": "blocked",
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "tiling": {
+            "surface": "oak"
+          }
+        }
+      },
+      "trace": []
+    }
+  },
+  {
+    "case": {
+      "label": "房间与楼层 ID 混用 拦截",
+      "request": {
+        "plan": {
+          "tool": "set_tiling",
+          "args": {
+            "zoneIds": [
+              "zone_0",
+              "level_1"
+            ],
+            "tiling": {
+              "surface": "bath"
+            }
+          }
+        },
+        "guard": true
+      },
+      "status": "blocked",
+      "names": [],
+      "tool": "set_tiling",
+      "value": "bath"
+    },
+    "actual": {
+      "status": "blocked",
+      "plan": {
+        "tool": "set_tiling",
+        "args": {
+          "zoneIds": [
+            "zone_0",
+            "level_1"
+          ],
+          "tiling": {
+            "surface": "bath"
+          }
+        }
+      },
+      "trace": []
+    }
+  }
+]
